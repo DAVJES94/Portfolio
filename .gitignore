@@ -8,6 +8,10 @@
 # testing
 /coverage
 
+# IDE/editor settings
+.idea/
+.vscode/
+
 # production
 /build
 
